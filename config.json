@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "config_revision": 9,
+  "config_revision": 10,
   "environment": "production",
   "metadata": {
     "app": "Targa Scanner",
@@ -68,7 +68,7 @@
     "start_vin_after_primary_results": true
   },
   "features": {
-    "rca": true,
+    "rca": false,
     "revision": true,
     "vehicle_data": true,
     "vin": true,
