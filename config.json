@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "config_revision": 7,
+  "config_revision": 8,
   "environment": "production",
   "metadata": {
     "app": "Targa Scanner",
@@ -130,7 +130,9 @@
     "contact_email": null
   },
   "access_control": {
-    "blocked_installation_tokens": [],
+    "blocked_installation_tokens": [
+      "CA938B36-D0EF-4E7D-B29B-742FBCC490A3"
+    ],
     "blocked_account_tokens": [],
     "block_message": "Accesso temporaneamente non disponibile.",
     "note": "Solo token pseudonimi, mai ID Apple o dati personali; la revoca locale è aggirabile."
