@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "config_revision": 11,
+  "config_revision": 12,
   "environment": "production",
   "metadata": {
     "app": "Targa Scanner",
@@ -96,7 +96,9 @@
     "MD": true,
     "SE": true,
     "LV": true,
-    "LT": true
+    "LT": true,
+    "SK": true,
+    "RS": true
   },
   "connectors": {
     "italy": {
